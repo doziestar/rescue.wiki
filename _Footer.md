@@ -1,1 +1,1 @@
-Humbly stated and Maintained by Chidozie C. Okafor
+Humbly Maintained by Chidozie C. Okafor
